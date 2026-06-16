@@ -55,8 +55,8 @@ function setupConfig(sheet) {
   sheet.getRange('A1:B1').setValues([['chiave','valore']]).setFontWeight('bold');
   sheet.getRange('A2:B9').setValues([
     ['persone', 12],
-    ['data_inizio', '29/05/2026'],
-    ['data_fine', '02/06/2026'],
+    ['data_inizio', '26/06/2026'],
+    ['data_fine', '28/06/2026'],
     ['check_in_ora', '17:00'],
     ['check_out_ora', '17:00'],
     ['acqua_litri_per_persona_giorno', 1.5],
@@ -182,11 +182,9 @@ var RICETTE_LIST = [
 // ---- MENU GIORNALIERO ----------------------------------------
 // Colonne: [data, giorno, colazione, pranzo, cena, nota]
 var MENU_LIST = [
-  ['29/05/2026', 'Venerdì',   '—',                 '',                          '',                           'Check-in 17:00 · Apericena in navigazione'],
-  ['30/05/2026', 'Sabato',    'Colazione a bordo', 'Frittata alle erbe',         'Pesce spada alla messinese', ''],
-  ['31/05/2026', 'Domenica',  'Colazione a bordo', 'Avocado toast con uova',     'Linguine tonno e limone',    ''],
-  ['01/06/2026', 'Lunedì',    'Colazione a bordo', 'Pasta fredda alla crudaiola','Risotto allo zafferano',     ''],
-  ['02/06/2026', 'Martedì',   'Colazione a bordo', '—',                          '—',                          'Check-out'],
+  ['26/06/2026', 'Venerdì',   '—',                 '',                          '',                           'Check-in 17:00 · Apericena in navigazione'],
+  ['27/06/2026', 'Sabato',    'Colazione a bordo', 'Frittata alle erbe',         'Pesce spada alla messinese', ''],
+  ['28/06/2026', 'Domenica',  'Colazione a bordo', 'Avocado toast con uova',     'Linguine tonno e limone',    ''],
 ];
 
 function forzaMenu() {
@@ -708,7 +706,7 @@ function generaRiepilogo() {
   [220, 75, 95, 200, 55].forEach(function(w, i) { rSheet.setColumnWidth(i + 1, w); });
 
   rSheet.getRange('A1:E1').merge()
-    .setValue('LISTA SPESA — CORSICA EXPERIENCE  ·  29 Mag–2 Giu 2026  ·  ' + persone + ' persone · ' + giorni + ' giorni')
+    .setValue('LISTA SPESA — CORSICA EXPERIENCE  ·  26 Giu–29 Giu 2026  ·  ' + persone + ' persone · ' + giorni + ' giorni')
     .setFontSize(12).setFontWeight('bold').setBackground('#0b3c5d').setFontColor('#fff').setVerticalAlignment('middle');
   rSheet.setRowHeight(1, 40);
 

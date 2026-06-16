@@ -74,7 +74,7 @@ if (burger && mobileNav) {
 }
 
 /* ── Countdown ──────────────────────────────────── */
-const DEPARTURE = new Date('2025-05-29T17:00:00+02:00').getTime();
+const DEPARTURE = new Date('2026-06-26T17:00:00+02:00').getTime();
 function updateCountdown() {
   const cdDays  = document.getElementById('cdDays');
   if (!cdDays) return;
